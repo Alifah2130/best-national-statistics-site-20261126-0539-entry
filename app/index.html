@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Statistik Indonesia — Angka Resmi Negara</title>
+<meta name="description" content="Penduduk, PDB, lapangan kerja, dan kemiskinan Indonesia dari rilis resmi BPS. Angka terbaru, sumber tercantum, bisa dicari dan dibandingkan.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">ID</span>
+      <span class="brand-text">
+        <strong>Statistik Indonesia</strong>
+        <small>Angka resmi negara, dibaca tanpa ribet</small>
+      </span>
+    </a>
+    <nav class="mainnav" aria-label="Navigasi utama">
+      <a href="#/" data-nav="home">Ringkasan</a>
+      <a href="#/penduduk" data-nav="penduduk">Penduduk</a>
+      <a href="#/ekonomi" data-nav="ekonomi">Ekonomi</a>
+      <a href="#/kerja" data-nav="kerja">Kerja</a>
+      <a href="#/daerah" data-nav="daerah">Daerah</a>
+      <a href="#/sumber" data-nav="sumber">Sumber</a>
+    </nav>
+  </div>
+</header>
+
+<main id="view" class="wrap" aria-live="polite"></main>
+
+<footer class="sitefooter">
+  <div class="wrap">
+    <p><strong>Statistik Indonesia</strong> — situs independen yang menyajikan ulang angka resmi pemerintah agar mudah dibaca. Bukan situs resmi BPS.</p>
+    <p>Data terakhir diperbarui 28 November 2026. Angka dapat direvisi oleh lembaga penerbit; periksa rilis aslinya lewat daftar <a href="#/sumber">sumber</a>.</p>
+    <p class="fine">Dibangun sebagai situs statis: tanpa pelacak, tanpa iklan, tanpa permintaan jaringan. Semua angka tersimpan di dalam situs.</p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
